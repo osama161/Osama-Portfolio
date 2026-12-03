@@ -1,0 +1,2 @@
+OSAMA NISAR — TECHNOLOGY & DIGITAL GROWTH
+Upload index.html, style.css, script.js and favicon.svg into your hosting public_html folder. No server-side runtime is required. The inquiry form opens an email draft; WhatsApp and telephone links are also available. Verify contact details, service scope and permission to use project names before publishing. HIPAA experience refers to prior product work, not independent certification. Edit HTML for page copy and script.js for project and service descriptions.
